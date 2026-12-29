@@ -77,11 +77,9 @@ Menunjukkan riwayat alert di `output/notification_log.txt`, dengan baris paling 
 
 ## • Sumber Data yang Di-scraping (Opsional)
 
-![gambar](images/ss5-source-webscraper.png)
+![gambar](UAS_Project_Kelompok_Automation-System/images/ss5-source-webscraper.png)
 
 ### Penjelasan :
 ```
 Menunjukkan halaman katalog latihan e-commerce webscraper.io yang menjadi sumber pengambilan data produk pada pipeline.
 ```
-
-
