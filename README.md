@@ -26,12 +26,12 @@
 
 ## • Eksekusi Pipeline & Alert (`main.py`)
 
-![gambar](images/ss1-pipeline_2.png)
+![gambar](UAS_Project_Kelompok_Automation-System/images/ss1-pipeline.png)
 
 ### Penjelasan :
-
+```
 Menunjukkan reset database, eksekusi pipeline utama, status Google Sheets `SKIPPED`, 3 alert produk unik beserta nominal IDR dan timestamp, serta pesan selesai.
-
+```
 ---
 
 ## • Hasil Unit Test (`unittest`)
@@ -39,35 +39,37 @@ Menunjukkan reset database, eksekusi pipeline utama, status Google Sheets `SKIPP
 ![gambar](UAS_Project_Kelompok_Automation-System/images/ss2-tests.png)
 
 ### Penjelasan :
-
+```
 Menunjukkan 3 unit test utama (`test_clean_and_validate_deduplicates`, `test_database_and_excel_report`, `test_parse_price_idr`) lulus dengan status `OK`.
-
+```
 ---
 
 ## • Daftar Artefak (`output/` & `backup/`)
 
-![gambar](images/ss3-artifacts.png)
+![gambar](UAS_Project_Kelompok_Automation-System/images/ss3-artifacts.png)
 
 ### Penjelasan :
-
+```
 Menunjukkan file keluaran di `output/` (`hasil_ocr.txt`, `laporan.xlsx`, `notification_log.txt`) dan cadangan di `backup/` (`backup_data.zip`, `database_backup.db`) beserta waktu pembuatannya.
-
+```
 ---
 
 ## • Laporan Excel (`laporan.xlsx`)
 
-![gambar](images/ss4-excel.png)
+![gambar](UAS_Project_Kelompok_Automation-System/images/ss4-excel.png)
 
 ### Penjelasan :
-
+```
 Menunjukkan isi tabel `Price_Report` (SKU, nama produk, toko, harga IDR, waktu ambil, URL) serta tab `Summary` dan `OCR_Results`.
-
+```
 ---
 
 ## • Log Notifikasi (`notification_log.txt`)
 
-![gambar](images/ss4-log_2.png)
+![gambar](UAS_Project_Kelompok_Automation-System/images/ss4-log.png)
 
 ### Penjelasan :
-
+```
 Menunjukkan riwayat alert di `output/notification_log.txt`, dengan baris paling bawah yang sesuai dengan produk dan timestamp pada `laporan.xlsx`.
+```
+
