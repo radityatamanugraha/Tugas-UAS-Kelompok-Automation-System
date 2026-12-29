@@ -1,0 +1,7 @@
+sku,name,store,price_raw,url,fetched_at
+LIVE-001,Dell Inspiron...,webscraper.io,$1144.2,https://webscraper.io/test-sites/e-commerce/static/product/111,2026-12-29T16:29:03
+LIVE-002,Dell Inspiron...,webscraper.io,$1144.2,https://webscraper.io/test-sites/e-commerce/static/product/111,2026-12-29T16:29:03
+LIVE-003,ThinkPad T540p,webscraper.io,$1178.99,https://webscraper.io/test-sites/e-commerce/static/product/33,2026-12-29T16:29:03
+LIVE-004,ThinkPad T540p,webscraper.io,$1178.99,https://webscraper.io/test-sites/e-commerce/static/product/33,2026-12-29T16:29:03
+LIVE-005,Dell XPS 13,webscraper.io,$1281.99,https://webscraper.io/test-sites/e-commerce/static/product/40,2026-12-29T16:29:03
+LIVE-006,Dell XPS 13,webscraper.io,$1281.99,https://webscraper.io/test-sites/e-commerce/static/product/40,2026-12-29T16:29:03

@@ -1,0 +1,4 @@
+sku,name,store,price,url,fetched_at
+LIVE-001,Dell Inspiron...,webscraper.io,18307200,https://webscraper.io/test-sites/e-commerce/static/product/111,2026-12-29T16:29:03
+LIVE-003,ThinkPad T540p,webscraper.io,18863840,https://webscraper.io/test-sites/e-commerce/static/product/33,2026-12-29T16:29:03
+LIVE-005,Dell XPS 13,webscraper.io,20511840,https://webscraper.io/test-sites/e-commerce/static/product/40,2026-12-29T16:29:03
