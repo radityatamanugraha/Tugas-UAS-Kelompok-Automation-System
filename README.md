@@ -73,3 +73,15 @@ Menunjukkan isi tabel `Price_Report` (SKU, nama produk, toko, harga IDR, waktu a
 Menunjukkan riwayat alert di `output/notification_log.txt`, dengan baris paling bawah yang sesuai dengan produk dan timestamp pada `laporan.xlsx`.
 ```
 
+---
+
+## • Sumber Data yang Di-scraping (Opsional)
+
+![gambar](images/ss5-source-webscraper.png)
+
+### Penjelasan :
+```
+Menunjukkan halaman katalog latihan e-commerce webscraper.io yang menjadi sumber pengambilan data produk pada pipeline.
+```
+
+
