@@ -8,9 +8,9 @@
 ---
 
 ## Soal Projek UAS :
-- Pipeline Python untuk scraping data produk dari `webscraper.io`, konversi harga ke Rupiah (kurs `16000`), deduplikasi, simpan ke SQLite (`sqlite3`), dan opsi sinkronisasi Google Sheets (otomatis `SKIPPED` jika belum dikonfigurasi).
-- Menghasilkan laporan Excel (`Price_Report`, `Summary`, `OCR_Results`), `notification_log.txt`, `hasil_ocr.txt`, serta cadangan di `backup/`.
-- Diverifikasi dengan unit test (`unittest`) untuk parsing harga, deduplikasi, database, dan laporan Excel.
+- Mengembangkan proyek UTS menjadi **Product Price Monitoring System** berbasis Python yang terintegrasi penuh (bukan sekadar kumpulan skrip terpisah) dengan luaran aplikasi, dataset, database, dokumentasi, dan backup.
+- Mengimplementasikan 5 materi wajib: laporan Excel otomatis (`OpenPyXL`), sinkronisasi Google Sheets, database SQLite (`sqlite3`), notifikasi otomatis berdasarkan kondisi, dan ekstraksi teks gambar (`OCR`).
+- Mematuhi ketentuan etika data, tanpa menyertakan kredensial/API key/token sensitif, serta siap diuji dan dijelaskan saat demonstrasi.
 
 ---
 
@@ -75,7 +75,7 @@ Menunjukkan riwayat alert di `output/notification_log.txt`, dengan baris paling 
 
 ---
 
-## • Sumber Data yang Di-scraping (Opsional)
+## • Sumber Data yang Di-scraping 
 
 ![gambar](UAS_Project_Kelompok_Automation-System/images/ss5-source-webscraper.png)
 
